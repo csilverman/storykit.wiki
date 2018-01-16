@@ -6,6 +6,7 @@ Figures are one of the most versatile elements of Storykit. They're building blo
 <figure>
 Content goes here
 </figure>
+```
 
 ### Figure: Image with sidecaption
 The image with sidecaption pattern can take different forms, depending on the modifier classes applied to the figure.
