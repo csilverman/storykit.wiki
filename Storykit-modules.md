@@ -12,6 +12,10 @@ Content goes here
 </figure>
 ```
 
+#### Modifying classes
+* `extend--left`: The figure will take up the entire width of the main content area, and extend left to the edge of the window.
+* `extend--right`: The figure will take up the entire width of the main content area, and extend right to the edge of the window.
+
 ### Figure: Image with sidecaption
 The image with sidecaption pattern can take different forms, depending on the modifier classes applied to the figure.
 
