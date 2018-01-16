@@ -1,5 +1,5 @@
 * Figure
-** Figure: Image
+    * Figure: Image
 * Sidenote
 
 ## Figure
