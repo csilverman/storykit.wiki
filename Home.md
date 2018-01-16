@@ -1,4 +1,4 @@
-Storykit is a framework designed to add some useful modules and widgets to a page.
+Storykit is a framework designed to make regular pages—blog posts, articles—more versatile and visually richer. 
 
 This assumes the following:
 
