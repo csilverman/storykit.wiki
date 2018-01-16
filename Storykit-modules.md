@@ -1,3 +1,7 @@
+* Figure
+** Figure: Image
+* Sidenote
+
 ## Figure
 Figures are one of the most versatile elements of Storykit. They're building blocks that can contain images, text, or both.
 
